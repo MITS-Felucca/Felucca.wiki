@@ -5,21 +5,20 @@ Then, write statement of work(SOW), in SOW, we should have a high level descript
 # Github build: 
 - Basically, we should use the format like sefemed as ours
 
-Issue session: 
-Work requirement, communication with teammates at this session
+# Issue session: 
+- Work requirement, communication with teammates at this session
 
-Requirement session:
-Track the requirement at this session
+# Requirement session:
+- Track the requirement at this session
 
-Project session: 
-Drag item to in progress when we are in progress
+# Project session: 
+- Drag item to in progress when we are in progress
 
-Wiki session: 
-Create new page, put note on the new page, all of them, organaize meeting note in one page
-in one page question, we put all question on it
+# Wiki session: 
+- Create new page, put note on the new page, all of them, organaize meeting note in one page in one page question, we put all question on it
 
-Code session: 
-All code should be put in code session.
+# Code session: 
+- All code should be put in code session.
 
 All click watch at github, once changed we can get notified.
  
