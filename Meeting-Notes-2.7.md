@@ -1,9 +1,9 @@
-Before meeting with customer, we should have a knowledge of the phraos code.
+Before next meeting with customer, we should have a knowledge of the phraos code.
 
 Then, write statement of work(SOW), in SOW, we should have a high level description of the project in requirement, artictecture, description of all the functionality, useage, number of userS, location ,platform, language, techinque ,framework? Get specific requriment from custmoer etc.
 
 # Github build: 
-- Basically, we should use the format like sefemed as ours
+- Basically, we should use the format mostly the same as Safemed
 
 # Issue session: 
 - Work requirement, communication with teammates at this session
