@@ -6,3 +6,12 @@
 
 ## Project Introduction
 
+## Project Manager:
+- Hasan Yaser (hyasar@andrew.cmu.edu)
+
+Contributor:
+
+- Di Mu (dimu@andrew.cmu.edu)
+- SuDi Lv (sudil@andrew.cmu.edu)
+- ZiHao Zhou (zihaozho@andrew.cmu.edu)
+- GuanCheng Li (guanchel@andrew.cmu.edu)
