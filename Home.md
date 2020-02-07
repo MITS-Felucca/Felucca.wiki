@@ -9,7 +9,7 @@
 ## Project Manager:
 - Hasan Yaser (hyasar@andrew.cmu.edu)
 
-Contributor:
+## Contributor:
 
 - Di Mu (dimu@andrew.cmu.edu)
 - SuDi Lv (sudil@andrew.cmu.edu)
