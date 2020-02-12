@@ -10,3 +10,7 @@ Q
 2. Do we need to build the accounting system? like username, email, password, profile, etc.
 3. tools to use? Bootstrap, AngularJS, Flask, Docker, etc.
 4. Distributed? load-balancing the request.
+5. Missing Output file when use apianalyzer, graphviz works fine.
+6. Too slow when using OOanalyzer dealing with large file.
+7. Is there any restriction on using Pharos, which might require us to use specific tools in some module?
+
