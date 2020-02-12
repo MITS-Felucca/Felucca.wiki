@@ -46,6 +46,8 @@ what kind of information to need?
 4. global configuration
 
 
+1. feedbacks.
+
 what is most important? priority order.
 
 candidate solution. Fresh voice. 
