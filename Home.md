@@ -12,6 +12,6 @@
 ## Contributor:
 
 - Di Mu (dimu@andrew.cmu.edu)
-- SuDi Lv (sudil@andrew.cmu.edu)
+- SuDi Lyu (sudil@andrew.cmu.edu)
 - ZiHao Zhou (zihaozho@andrew.cmu.edu)
 - GuanCheng Li (guanchel@andrew.cmu.edu)
