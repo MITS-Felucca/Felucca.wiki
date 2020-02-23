@@ -13,3 +13,6 @@ Q
 5. Missing Output file when use apianalyzer, graphviz works fine.
 6. Too slow when using OOanalyzer dealing with large file.
 7. Is there any restriction on using Pharos, which might require us to use specific tools in some module?
+
+Q(02/23/2020)
+1. Do we need to store all the data including binaries inside the docker for isolation? Or we could store binaries on local machines and only execute them inside binaries.
