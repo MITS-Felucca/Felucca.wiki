@@ -1,5 +1,5 @@
 # Current progress and points for attention
-We have a basic workflow and architect right now. Therefore, we should focus more on specific use cases,  details about the implementation scenario, e.g., history, what kind of report type, type of file to submit should be, how to generate the report, and the type of which style? \\
+We have a basic workflow and architect right now. Therefore, we should focus more on specific use cases,  details about the implementation scenario, e.g., history, what kind of report type, type of file to submit should be, how to generate the report, and the type of which style? 
 Meanwhile, in order to work parallelly, we should use the same VM environment.
 
 # Get clarification from Jeff
