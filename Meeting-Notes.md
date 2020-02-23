@@ -2,3 +2,4 @@
 - [Meeting Notes 1.31](https://github.com/MITS-Felucca/Felucca/wiki/MeetingNotes1.31)
 - [Meeting Notes 2.7](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-2.7)
 - [Meeting Notes 2.12](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-2.12)
+- [Meeting Notes 2.23](https://github.com/MITS-Felucca/Felucca/wiki/MeetingNote-2.23)
