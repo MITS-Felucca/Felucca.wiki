@@ -5,6 +5,8 @@
 3. Will Pharos be used by multiple users under offline mode?
 4. How does Pharos provide process information of an execution?
 5. What is the size of files and executions?
+6. Will single Pharos execution utilize all CPU resources? (One-at-a-time or concurrent execution)
+
 
 Options of execution:
 1. Server on host machine, start a container for each execution
@@ -19,4 +21,5 @@ Options of execution:
 3. Run a VM, run server inside it, start a container for each execution
     - Advantage: Full isolation, easier update(just replace the container)
     - Disadvantage: Overhead brought by VM and container (The resource of both the VM and the container is limited)
-Disadvantage: Overhead brought by VM (The resource is limited)
+
+Tech Stack:
