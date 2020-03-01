@@ -1,1 +1,19 @@
 # Customer Communications
+
+1. Does Pharos require privileged access of container?
+2. Is it available to provide users a Virtual Machine with the whold program inside it?
+
+Options of execution:
+1. Server on host machine, start a container for each execution
+    - Advantage: Fast
+    - Disadvantage: Weaker isolation
+2. Run a VM, run server & execution inside the VM
+    - Advantage: Better isolation
+    - Disadvantage: 
+        1. re-install a VM for each update
+        2. Overhead brought by VM (The resource is limited)
+
+3. Run a VM, run server inside it, start a container for each execution
+    - Advantage: Full isolation, easier update(just replace the container)
+    - Disadvantage: Overhead brought by VM and container (The resource of both the VM and the container is limited)
+Disadvantage: Overhead brought by VM (The resource is limited)
