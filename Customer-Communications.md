@@ -3,6 +3,7 @@
 1. Does Pharos require privileged access of container?
 2. Is it available to provide users a Virtual Machine with the whold program inside it?
 3. Will Pharos be used by multiple users under offline mode?
+4. How does Pharos provide process information of an execution?
 
 Options of execution:
 1. Server on host machine, start a container for each execution
