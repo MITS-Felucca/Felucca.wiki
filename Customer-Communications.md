@@ -6,6 +6,7 @@
 4. How does Pharos provide process information of an execution?
 5. What is the size of files and executions?
 6. Will single Pharos execution utilize all CPU resources? (One-at-a-time or concurrent execution)
+7. Does Pharos need authentication to differentiate developers from non-developers?
 
 
 Options of execution:
