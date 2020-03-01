@@ -24,3 +24,4 @@ Options of execution:
     - Disadvantage: Overhead brought by VM and container (The resource of both the VM and the container is limited)
 
 Tech Stack:
+1. MySQL or NoSQL?
