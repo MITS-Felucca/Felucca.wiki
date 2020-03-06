@@ -3,4 +3,4 @@
 - [Meeting Notes 2.7](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-2.7)
 - [Meeting Notes 2.12](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-2.12)
 - [Meeting Notes 2.23](https://github.com/MITS-Felucca/Felucca/wiki/MeetingNote-2.23)
-- [Meeting Notes 2.23](https://github.com/MITS-Felucca/Felucca/wiki/MeetingNote-3.6)
+- [Meeting Notes 3.6](https://github.com/MITS-Felucca/Felucca/wiki/MeetingNote-3.6)
