@@ -11,3 +11,32 @@ Jeff:
 5. Every tool is one process, give the option to users to run sequentially or concurrently if they submit multiple files at a time. 
 
 6. We can change the code of the tool to modify the intermediate output and final output. 
+
+
+system as a black box, only care in and out.
+Analyst: output: file, run tools on it, meaningful
+security not primary. They could run it on a machine in a secure lab.
+Developers care about the code and the test, instead of output.
+
+We can take the tools and make change to them. Not containers. 
+
+Sharing results is not at high priority. They could just email them.
+
+Don’t care about isolation. 
+
+
+usecase first.
+
+List all requirements, and then discuss the design of architecture.
+
+7. Grab info from stdout.
+
+Size of json is few KBs. Depends on input.
+
+Just kill Pharos task if timeout. It is a single process. No need to clean the states, all tools are independent.
+
+__serialize analysis, specify subsequent actions.
+
+User accounts to store all history records.
+
+Concurrent tasks depend on user options.
