@@ -5,6 +5,8 @@
 
 ## [Meeting Notes](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes)
 
+## Document
+### [Use Case document and architecture]https://github.com/MITS-Felucca/Felucca/wiki/Use-Case-document-and-architecture
 ## Project Introduction
 
 ## Project Manager:
