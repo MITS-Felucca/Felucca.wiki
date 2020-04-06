@@ -1,14 +1,13 @@
 # WIKI of FeLucca
-
-* [Introduction of project](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/2020%20MITS%20Practicum%20Project%20Descriptions.pdf)
-* [Statement of Works](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Statement_of_Works____Felucca.pdf)
-
 ## [Meeting Notes](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes)
 
 ## Document
-### [Usecase document and architecture](https://docs.google.com/document/d/1qJGDm3S1cmKd7vlhU012d4YNpcpSn6oHwX2n8wYIIqk/edit?usp=sharing)
-## Project Introduction
+* [Usecase document and architecture](https://docs.google.com/document/d/1qJGDm3S1cmKd7vlhU012d4YNpcpSn6oHwX2n8wYIIqk/edit?usp=sharing)
+* [Pharos knowledge WIKI](https://github.com/MITS-Felucca/Felucca/wiki/Pharos-knowledge-WIKI)
 
+## Project Introduction
+* [Introduction of project](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/2020%20MITS%20Practicum%20Project%20Descriptions.pdf)
+* [Statement of Works](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Statement_of_Works____Felucca.pdf)
 ## Project Manager:
 - Hasan Yaser (hyasar@andrew.cmu.edu)
 
