@@ -1,6 +1,6 @@
 According to client Jeff:
 
-#Create account and multi-user cases design **is approved**. 
+#Create account and multi-user cases design is approved. 
 
 Clarification on the user story of multi-users scenario and importance of accounts.
 
