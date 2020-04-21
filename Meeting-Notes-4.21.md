@@ -23,6 +23,10 @@
 
 7. Introduce our test cases
 
+8. Screenshots of meeting notes in Wiki.
+
+9. All questions will be based on slide contents.
+
 # Github
 
 1. In summer, we should separate each use case into small fragments (functionality), and create an issue for them, to track and record the contribution of each member.
