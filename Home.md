@@ -1,4 +1,4 @@
-# WIKI of FeLucca
+# WIKI of Felucca
 ## [Meeting Notes](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes)
 
 ## Document
