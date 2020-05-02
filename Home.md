@@ -2,7 +2,6 @@
 ## [Meeting Notes](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes)
 
 ## Document
-* [Usecase document and architecture](https://docs.google.com/document/d/1qJGDm3S1cmKd7vlhU012d4YNpcpSn6oHwX2n8wYIIqk/edit?usp=sharing)
 * [Pharos knowledge WIKI](https://github.com/MITS-Felucca/Felucca/wiki/Pharos-knowledge-WIKI)
 * [Felucca Statement of Work](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Statement_of_Works____Felucca.pdf)
 * [Felucca Quality, Risk and Configuration](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Felucca%20Quality%2C%20Risk%20and%20Configuration.pdf)
