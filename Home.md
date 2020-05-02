@@ -4,7 +4,7 @@
 ## Document
 * [Usecase document and architecture](https://docs.google.com/document/d/1qJGDm3S1cmKd7vlhU012d4YNpcpSn6oHwX2n8wYIIqk/edit?usp=sharing)
 * [Pharos knowledge WIKI](https://github.com/MITS-Felucca/Felucca/wiki/Pharos-knowledge-WIKI)
-
+* [Felucca Statement of Work](https://github.com/MITS Felucca/Felucca/blob/master/artifact/Statement_of_Works____Felucca.pdf)
 ## Project Introduction
 * [Introduction of project](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/2020%20MITS%20Practicum%20Project%20Descriptions.pdf)
 * [Statement of Works](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Statement_of_Works____Felucca.pdf)
