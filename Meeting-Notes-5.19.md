@@ -1,8 +1,9 @@
 - Take some independent tasks or big tasks for the whole team. Create small chunks of tasks.
-- Select the tasks for two-week period.
+- Select the tasks for two-week periods.
 - Divide & Conquer layers in the backend.
 - Manually test execution.
 - Map architecture to issues.
 - Sub-tests for small goals.
 - MVP (Minimum valid product), a running demo.
 - Add more data under issues, like estimate time.
+- Periodical meeting: 5:00 pm, Monday
