@@ -10,3 +10,4 @@
 - [Meeting Notes 4.21](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-4.21)
 - [Meeting Notes 4.28](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-4.28)
 - [Meeting Notes 5.19](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-5.19)
+- [Meeting Notes 5.26](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-5.26)
