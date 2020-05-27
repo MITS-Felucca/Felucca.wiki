@@ -1,5 +1,5 @@
 # Tool Type 
-In the future, we may create a Toop Type enum class
+In the future, we may create a Tool type enum class
 # We should create a Status enum class
 # Execution manager
 Add a Map: environment variable -> Task object
