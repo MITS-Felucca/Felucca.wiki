@@ -1,0 +1,4 @@
+- Provide a demo website for users to try.
+- Divide arguments into sections.
+- Assume users have knowledge about Pharos.
+- Provide stream output of tasks ASAP (intermediate results)
