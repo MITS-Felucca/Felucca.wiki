@@ -14,3 +14,4 @@
 - [Meeting Notes 6.1](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-6.1)
 - [Meeting Notes 6.15](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-6.15)
 - [Meeting Notes 6.16 with Jeff](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-6.16-with-Jeff)
+- [Meeting Notes 6.29](https://github.com/MITS-Felucca/Felucca/wiki/Meeting-Notes-6.29)
