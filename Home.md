@@ -10,7 +10,7 @@
 ## Project Introduction
 * [Introduction of project](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/2020%20MITS%20Practicum%20Project%20Descriptions.pdf)
 ## Project Manager:
-- Hasan Yaser (hyasar@andrew.cmu.edu)
+- Hasan Yasar (hyasar@andrew.cmu.edu)
 
 ## Contributor:
 
