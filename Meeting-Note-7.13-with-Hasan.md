@@ -1,0 +1,7 @@
+- Scalability (Export & Import schemas)
+- Maintainability (Update kernel)
+- graphic presentation of some tools with some example (SonarQube, PyLint, Pep8, Doc Generation)
+- metric of quality(reports from SonarQube, PyLint, Pep8)
+- Add a "Lesson Learned" in presentation
+- Make a video as a quick demo
+- Requirement & Installation Guide of Felucca
