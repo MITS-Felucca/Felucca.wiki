@@ -7,6 +7,8 @@
 * [Felucca Quality, Risk and Configuration](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Felucca%20Quality%2C%20Risk%20and%20Configuration.pdf)
 * [Felucca Requirement Document](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Felucca%20Requirement%20Document.pdf)
 * [Felucca Architecture Document](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/Felucca%20Architecture%20Document.pdf)
+* [ReadMe](https://github.com/MITS-Felucca/Felucca/blob/master/README.md)
+* [Installation](https://github.com/MITS-Felucca/Felucca/blob/master/installation.md)
 ## Project Introduction
 * [Introduction of project](https://github.com/MITS-Felucca/Felucca/blob/master/artifact/2020%20MITS%20Practicum%20Project%20Descriptions.pdf)
 ## Project Manager:
